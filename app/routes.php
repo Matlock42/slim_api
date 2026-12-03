@@ -15,7 +15,7 @@ return function (App $app) {
         return $response;
     });
 
-    $app->get('/', function (Request $request, Response $response) {
+    $app->get('/v1', function (Request $request, Response $response) {
         $response->getBody()->write('Hello world!');
         return $response;
     });
