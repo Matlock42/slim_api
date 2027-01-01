@@ -27,7 +27,7 @@
         "monolog/monolog": "^3.13",
         "php-di/php-di": "^7.1",
         "slim/psr7": "^1.8",
-        "slim/slim": "^4.10"
+        "slim/slim": "^4.16"
     },
     "require-dev": {
         "jangregor/phpstan-prophecy": "^1.0.0",
